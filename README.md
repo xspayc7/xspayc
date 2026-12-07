@@ -59,6 +59,10 @@ ilgi_alanı: Backend Geliştirme, AI/ML, Yazılım Mimarisi
 
 <br><br>
 
+<img src="https://raw.githubusercontent.com/xspayc7/xspayc/output/github-contribution-grid-snake-dark.svg" alt="Yılan animasyonu" width="100%" />
+
+<br><br>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" width="100%" alt="Alt başlık" />
 
 ⭐ Profilime uğradığınız için teşekkürler! Birlikte kod yazmak dileğiyle 🚀
