@@ -15,6 +15,7 @@
 
 <br>
 
+```yaml
 isim:       Mustafa
 
 rol:        Bilgisayar Mühendisi
@@ -30,6 +31,7 @@ ilgi_alanı: Backend Geliştirme, AI/ML, Yazılım Mimarisi
 🤖 AI / ML alanına derin bir ilgi duyuyorum ve bu alanda kendimi geliştiriyorum
 🌱 Her gün yeni bir şeyler öğrenmeye devam ediyorum
 📫 Bana ulaşmak veya iş birliği yapmak isterseniz aşağıdaki kanallardan iletişime geçebilirsiniz
+```
 <br> <div align="center"> <a href="mailto:xspayc@gmail.com"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="https://linkedin.com/in/karadenizmustafa"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://medium.com/@xspayc"> <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /> </a> <a href="https://www.hackerrank.com/xspayc"> <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /> </a> <a href="https://leetcode.com/xspayc/"> <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /> </a> </div> <br> <div align="center">
 
 Diller & Frameworkler
