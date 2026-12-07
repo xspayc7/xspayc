@@ -27,7 +27,8 @@ odak:       C# & SQL Server · Siber Güvenlik & Ağ
 ilgi_alanı: C# Uygulamaları, Veritabanı, Ağ & Güvenlik Araçları
 
 🎓 2,69 not ortalaması ile Bilgisayar Programcılığından mezun oldum.
-💻 .NET Core ve Spring Boot ile backend geliştirme yapıyorum
+💻 C# ve SQL Server ile uygulama geliştiriyorum
+🛡️ Siber güvenlik, ağ analizi ve güvenlik araçları üzerinde pratikler yapıyorum
 🤖 AI / ML alanına derin bir ilgi duyuyorum ve bu alanda kendimi geliştiriyorum
 🌱 Her gün yeni bir şeyler öğrenmeye devam ediyorum
 📫 Bana ulaşmak veya iş birliği yapmak isterseniz aşağıdaki kanallardan iletişime geçebilirsiniz
