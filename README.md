@@ -18,7 +18,7 @@
 ```yaml
 isim:       Mustafa
 
-rol:        Bilgisayar Mühendisi
+rol:        Bilgisayar Programcısı
 
 odak:       .NET Core · Spring Boot · Yapay Zeka / Makine Öğrenmesi
 
